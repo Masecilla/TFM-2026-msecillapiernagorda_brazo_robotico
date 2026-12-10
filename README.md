@@ -6,14 +6,14 @@
 
 | | |
 |---|---|
-| **Student** | <Name Surname> ([@github-user](https://github.com/github-user)) |
-| **Tutor(s)** | <Name Surname>, <Name Surname> |
-| **Degree** | <TFG / TFM> — <Degree name>, ETSI Telecomunicación, Universidad Politécnica de Madrid |
+| **Student** | María Secilla Piernagorda (@Masecilla) |
+| **Tutor(s)** | Ana Carretero Pérez |
+| **Degree** | TFM — MUISE , ETSI Telecomunicación, Universidad Politécnica de Madrid |
 | **Lab** | B105 Electronic Systems Lab |
-| **Year** | <academic year> |
+| **Year** | 2026/27 |
 | **Status** | 🟡 In progress <!-- 🟢 Defended on YYYY-MM-DD --> |
-| **Builds on** | <link to the previous repository, or "—"> |
-| **Report** | <link to the PDF in docs/ or to a read-only Overleaf link> |
+| **Builds on** | - |
+| **Report** | (https://www.overleaf.com/project/6ad6358f48677fe8a0a4deb8/share#7665a0c8954eaefc6160cc3359c5452781b309e55d85ecfc) |
 
 ## First steps (delete this section when done)
 
